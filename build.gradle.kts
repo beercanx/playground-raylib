@@ -14,7 +14,7 @@ buildscript {
     // Review these on each update of the AGP (com.android.application)
     gradle.extra["securityBoms"] = listOf(
         "org.bouncycastle:bc-jdk18on-bom:1.87",
-        "io.netty:netty-bom:4.2.21.Final",
+        "io.netty:netty-bom:4.2.22.Final",
         "com.google.guava:guava-bom:33.8.0-jre",
     )
     gradle.extra["securityPatches"] = listOf(
